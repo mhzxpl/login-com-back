@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Catnana — Fases Futuristas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div id="ui">
+    <div id="topbar">
+      <div id="title">CATNANA</div>
+      <div id="status">Fase: <span id="phaseName">Cidade</span> • Peixes: <span id="fishCount">0</span></div>
+    </div>
+    <div id="game-container"></div>
+    <div id="hud">
+      <button id="btnSound">Som: On</button>
+      <button id="btnNext">Próxima Fase</button>
+      <div id="mission">Missão: Colete 5 peixes nesta área.</div>
+    </div>
+  </div>
+
+  <div id="dialog" class="hidden">
+    <div id="dialogText"></div>
+    <button id="dialogOk">OK</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
